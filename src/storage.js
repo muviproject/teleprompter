@@ -26,7 +26,7 @@ export const DEFAULT_SETTINGS = {
   keyBindings: { ...DEFAULT_KEY_BINDINGS },
 };
 
-const SAMPLE_MARKDOWN = `# Bienvenida a Eli Promter
+const SAMPLE_MARKDOWN = `# Bienvenida a MuVi Prompter
 
 Pega cualquier guion desde **Google Docs** y la app respeta los párrafos, títulos y negritas automáticamente.
 
@@ -76,7 +76,7 @@ export function saveSettings(settings) {
 }
 
 export function createSampleScript() {
-  const doc = parseMarkdown(SAMPLE_MARKDOWN, 'Guía rápida — Eli Promter');
+  const doc = parseMarkdown(SAMPLE_MARKDOWN, 'Guía rápida — MuVi Prompter');
   const now = Date.now();
   return {
     id: newId(),
@@ -119,7 +119,7 @@ export function saveCurrentId(id) {
 }
 
 export function exportBackupJson(scripts) {
-  return JSON.stringify({ app: 'eli-promter', version: 1, exportedAt: new Date().toISOString(), scripts }, null, 2);
+  return JSON.stringify({ app: 'muvi-prompter', version: 1, exportedAt: new Date().toISOString(), scripts }, null, 2);
 }
 
 export function parseBackupJson(rawText, existingScripts) {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eli-promter-v1';
+const CACHE_NAME = 'muvi-prompter-v2';
 const APP_SHELL = [
   './',
   './index.html',

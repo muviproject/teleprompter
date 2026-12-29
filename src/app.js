@@ -562,7 +562,7 @@ function downloadBackup() {
   const a = document.createElement('a');
   const day = new Date().toISOString().slice(0, 10);
   a.href = URL.createObjectURL(blob);
-  a.download = `eli-promter-respaldo-${day}.json`;
+  a.download = `muvi-prompter-respaldo-${day}.json`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   showToast('Respaldo descargado.');
@@ -602,7 +602,7 @@ function renderLibrary() {
       <header class="topbar">
         <div class="topbar-title-wrap">
           <img class="brand-mark" src="./icons/icon.svg" alt="">
-          <h1 class="topbar-title">Eli Promter</h1>
+          <h1 class="topbar-title">MuVi Prompter</h1>
         </div>
         <div class="topbar-actions">
           <button class="icon-btn" id="btn-settings" aria-label="Ajustes">${icon('settings')}</button>

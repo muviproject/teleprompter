@@ -1,6 +1,6 @@
 {
-  "name": "Eli Promter — MuViProject",
-  "short_name": "Eli Promter",
+  "name": "MuVi Prompter",
+  "short_name": "MuVi Prompter",
   "description": "Teleprompter con seguimiento por voz (Español / Inglés), pegado desde Google Docs y control por pedal Bluetooth.",
   "lang": "es",
   "start_url": "./",
